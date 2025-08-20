@@ -1,0 +1,18 @@
+@charset "utf-8";
+.bg_cafe   {
+    background-color: #442E1B;
+}
+.bg_coyote {
+    background-color: #84592C;
+}
+.bg_beige {
+    background-color: #E7D0A7;
+}
+.bg_terracota   {
+    background-color: #742F13;
+}
+.bg_contacto {
+    background-image: url(images/imagencontacto.jpg);
+    background-size: 18% auto;
+    background-position: 28% 0%;
+}
